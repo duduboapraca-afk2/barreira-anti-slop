@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Teu agente gera slop. Tu nem vê.">
+  <rect width="1280" height="640" fill="#f7f4ee"/>
+  <text x="80" y="92" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="1" fill="#6c3df4">BARREIRA ANTI-SLOP &#183; EQUIPE6</text>
+  <text x="78" y="218" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800" fill="#17171f">Teu agente gera slop.</text>
+  <text x="78" y="330" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800" fill="#17171f">Tu nem v&#234;.</text>
+  <rect x="82" y="362" width="390" height="12" fill="#6c3df4"/>
+  <text x="80" y="445" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#555560">A barreira que nomeia o defeito</text>
+  <text x="80" y="495" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#555560">antes de publicar.</text>
+  <g transform="rotate(-8 1030 460)">
+    <rect x="800" y="370" width="460" height="170" rx="18" fill="none" stroke="#d92323" stroke-width="10"/>
+    <text x="1030" y="482" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="800" letter-spacing="2" fill="#d92323">BARRADO</text>
+  </g>
+  <g>
+    <rect x="0" y="600" width="1280" height="40" fill="#17171f"/>
+    <path d="M0 640 L60 600 L130 600 L70 640 Z M180 640 L240 600 L310 600 L250 640 Z M360 640 L420 600 L490 600 L430 640 Z M540 640 L600 600 L670 600 L610 640 Z M720 640 L780 600 L850 600 L790 640 Z M900 640 L960 600 L1030 600 L970 640 Z M1080 640 L1140 600 L1210 600 L1150 640 Z" fill="#f5b921"/>
+  </g>
+</svg>
