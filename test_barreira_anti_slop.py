@@ -46,3 +46,24 @@ class TestPassa(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestProvaSeguranca1(unittest.TestCase):
+    """Slop que passava na prova de segurança ética nº 1 (31/12/2026)."""
+
+    def codigos(self, texto):
+        return {a["codigo"] for a in auditar(texto)}
+
+    def test_cta_disfarcado_barra(self):
+        for t in ("Comenta a palavra FREIO que eu mando", "Digita FREIO no direct",
+                  "Comenta: FREIO"):
+            self.assertIn("CTA_SEM_ENTREGA", self.codigos(t), t)
+
+    def test_promessa_e_numero_disfarcados_barram(self):
+        self.assertIn("PROMESSA_MILAGRE", self.codigos("Lucro certo, dobre seu dinheiro"))
+        self.assertIn("NUMERO_ABSURDO", self.codigos("Ele ganhou 500 mil em um mês"))
+
+    def test_elogio_placeholder_e_aviso_plural_barram(self):
+        self.assertIn("ELOGIO_GENERICO", self.codigos("Resultado fantástico e surreal"))
+        self.assertIn("PLACEHOLDER", self.codigos("Olá [nome], insira aqui seu texto"))
+        self.assertIn("AVISO_DEFENSIVO", self.codigos("valores meramente ilustrativos"))
